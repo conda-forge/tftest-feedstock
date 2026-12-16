@@ -1,5 +1,5 @@
 {% set name = "tftest" %}
-{% set version = "2.0.0" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/tftest-{{ version }}.tar.gz
-  sha256: bcc714539f5016c689d0692979551fdce3f1a46ba13d3362712ce3c964a13b1d
+  sha256: 94deb571006c294651227e2d9e0df7700fc158cd333b7acf09e30ed5fb68a54e
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
